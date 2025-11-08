@@ -5,6 +5,10 @@
 
 A Model Context Protocol (MCP) server for interacting with Linode's API to manage cloud resources. This package enables Large Language Models (LLMs) like Claude to manage Linode instances through a standardized interface.
 
+<a href="https://glama.ai/mcp/servers/@komer3/linode-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@komer3/linode-mcp/badge" alt="Linode Server MCP server" />
+</a>
+
 ## Features
 
 - List Linode regions, instance types, and instances
@@ -151,5 +155,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Linode API](https://www.linode.com/docs/api/) for providing the cloud infrastructure API
 - [Model Context Protocol](https://modelcontextprotocol.io/) for the standard interface specification
 - [Claude](https://claude.ai/) for AI assistant capabilities
-
-
